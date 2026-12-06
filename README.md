@@ -14,7 +14,7 @@ This repository hosts the **Next.js 14 (App Router)** frontend application for *
 ## Live Deployment
 
 Your project is live at:  
-`https://v0-greenwise-ai-app.vercel.app`
+`https://greenwise-ai-app.vercel.app`
 
 ## Core Modules
 
